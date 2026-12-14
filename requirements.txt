@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pydantic
+xgboost
+joblib
+pandas
+pyarrow
+numpy
+scikit-learn>=1.6.0

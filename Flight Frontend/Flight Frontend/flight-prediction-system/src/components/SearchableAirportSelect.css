@@ -1,0 +1,127 @@
+.airport-select {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.airport-select label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #46566e;
+}
+
+.airport-select-control {
+  position: relative;
+}
+
+.airport-select-pin {
+  position: absolute;
+  left: 12px;
+  top: 13px;
+  color: #8c9aaf;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.airport-select-control input {
+  width: 100%;
+  height: 43px;
+  border: 1px solid #dfe5ed;
+  border-radius: 8px;
+  padding: 0 36px 0 38px;
+  outline: none;
+  background: #ffffff;
+  color: #34445c;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  transition: 0.2s ease;
+}
+
+.airport-select-control input:focus {
+  border-color: #2878e5;
+  box-shadow: 0 0 0 3px rgba(40, 120, 229, 0.09);
+}
+
+.airport-select-red .airport-select-control input:focus {
+  border-color: #e05252;
+  box-shadow: 0 0 0 3px rgba(224, 82, 82, 0.09);
+}
+
+.airport-select-control input:disabled {
+  background: #f5f7fa;
+  color: #98a4b5;
+  cursor: not-allowed;
+}
+
+.airport-select-toggle {
+  position: absolute;
+  right: 6px;
+  top: 6px;
+  width: 30px;
+  height: 31px;
+  border: none;
+  background: transparent;
+  color: #7c8ca3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+}
+
+.airport-select-toggle:hover:not(:disabled) {
+  background: #f2f5fa;
+  color: #2b3c56;
+}
+
+.airport-select-menu {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  max-height: 220px;
+  overflow-y: auto;
+  background: #ffffff;
+  border: 1px solid #d9e2ee;
+  border-radius: 10px;
+  box-shadow: 0 12px 28px rgba(18, 36, 66, 0.12);
+  list-style: none;
+  padding: 6px;
+  z-index: 40;
+}
+
+.airport-select-option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 9px 11px;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #2a3b55;
+  cursor: pointer;
+}
+
+.airport-select-option:hover,
+.airport-select-option.highlighted {
+  background: #eef4ff;
+  color: #1c5fc2;
+}
+
+.airport-select-option.selected {
+  background: #e6f0ff;
+  color: #1a58b8;
+}
+
+.airport-select-option small {
+  font-size: 10px;
+  font-weight: 600;
+  color: #2878e5;
+}
+
+.airport-select-empty {
+  padding: 12px;
+  text-align: center;
+  font-size: 12px;
+  color: #8c9aaf;
+}

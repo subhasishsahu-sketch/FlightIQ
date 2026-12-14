@@ -1,0 +1,405 @@
+/* Main Page */
+
+.delay-page {
+  padding: 30px;
+  width: 100%;
+  color: #172b4d;
+}
+
+.delay-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.delay-label {
+  color: #2878e5;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.delay-heading h1 {
+  font-size: 27px;
+  font-weight: 700;
+  margin: 8px 0;
+}
+
+.delay-heading p {
+  color: #7b8798;
+  font-size: 14px;
+}
+
+.delay-heading-icon {
+  width: 58px;
+  height: 58px;
+  background: #eaf2ff;
+  color: #2878e5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 15px;
+}
+
+/* Information Banner */
+
+.delay-info-banner {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  background: #edf5ff;
+  border: 1px solid #d8e8ff;
+  padding: 18px 20px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+}
+
+.delay-info-icon {
+  color: #2878e5;
+  padding-top: 2px;
+}
+
+.delay-info-banner h3 {
+  font-size: 14px;
+  margin-bottom: 5px;
+  color: #1e4f91;
+}
+
+.delay-info-banner p {
+  font-size: 13px;
+  color: #58718f;
+  line-height: 1.6;
+}
+
+/* Main Content */
+
+.delay-content {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 22px;
+  align-items: start;
+}
+
+/* Form Card */
+
+.delay-form-card,
+.delay-result-card {
+  background: #ffffff;
+  border: 1px solid #e9edf3;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 3px 15px rgba(30, 55, 90, 0.04);
+}
+
+.delay-card-heading {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 28px;
+}
+
+.delay-card-icon {
+  width: 43px;
+  height: 43px;
+  background: #edf4ff;
+  color: #2878e5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 11px;
+}
+
+.delay-card-heading h2 {
+  font-size: 17px;
+  margin-bottom: 5px;
+}
+
+.delay-card-heading p {
+  font-size: 12px;
+  color: #8793a5;
+}
+
+/* Form Grid */
+
+.delay-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px 18px;
+}
+
+.delay-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.delay-field label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #46566e;
+}
+
+.delay-field input,
+.delay-field select {
+  width: 100%;
+  height: 43px;
+  border: 1px solid #dfe5ed;
+  border-radius: 8px;
+  padding: 0 12px;
+  outline: none;
+  background: #ffffff;
+  color: #34445c;
+  font-size: 12px;
+  transition: 0.2s ease;
+}
+
+.delay-field input:focus,
+.delay-field select:focus {
+  border-color: #2878e5;
+  box-shadow: 0 0 0 3px rgba(40, 120, 229, 0.09);
+}
+
+.delay-field input::placeholder {
+  color: #a5afbd;
+}
+
+/* Input Icons */
+
+.delay-input-icon {
+  position: relative;
+}
+
+.delay-input-icon svg {
+  position: absolute;
+  left: 12px;
+  top: 13px;
+  color: #8c9aaf;
+  pointer-events: none;
+}
+
+.delay-input-icon input {
+  padding-left: 38px;
+}
+
+/* Form Buttons */
+
+.delay-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 30px;
+  padding-top: 22px;
+  border-top: 1px solid #edf0f4;
+}
+
+.delay-reset-btn,
+.delay-predict-btn {
+  height: 43px;
+  padding: 0 19px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.delay-reset-btn {
+  background: #ffffff;
+  border: 1px solid #dfe5ed;
+  color: #65748a;
+}
+
+.delay-reset-btn:hover {
+  background: #f5f7fa;
+}
+
+.delay-predict-btn {
+  background: #2878e5;
+  border: 1px solid #2878e5;
+  color: #ffffff;
+}
+
+.delay-predict-btn:hover {
+  background: #1765ce;
+  transform: translateY(-1px);
+}
+
+/* Result Card */
+
+.delay-result-card {
+  min-height: 390px;
+}
+
+.delay-result-icon {
+  width: 45px;
+  height: 45px;
+  background: #eaf7f1;
+  color: #1b9b68;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.delay-result-card > h2 {
+  font-size: 17px;
+  margin-bottom: 25px;
+}
+
+/* Empty State */
+
+.delay-empty-state {
+  min-height: 215px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.delay-empty-state svg {
+  color: #b9c9df;
+  margin-bottom: 17px;
+}
+
+.delay-empty-state h3 {
+  font-size: 14px;
+  color: #45566e;
+  margin-bottom: 9px;
+}
+
+.delay-empty-state p {
+  color: #98a3b2;
+  font-size: 12px;
+  line-height: 1.6;
+  max-width: 230px;
+}
+
+/* Result Note */
+
+.delay-result-note {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  padding: 13px;
+  background: #f5f8fc;
+  border-radius: 8px;
+  color: #77869b;
+  font-size: 11px;
+}
+
+/* Demo Result */
+
+.delay-demo-result {
+  padding-top: 5px;
+}
+
+.delay-demo-badge {
+  display: inline-block;
+  background: #fff4df;
+  color: #b77b18;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 6px 10px;
+  border-radius: 20px;
+  margin-bottom: 15px;
+}
+
+.delay-demo-result h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+  color: #263b59;
+}
+
+.delay-demo-result > p {
+  font-size: 12px;
+  color: #8995a5;
+  line-height: 1.6;
+}
+
+.delay-submitted-details {
+  margin: 22px 0;
+  background: #f7f9fc;
+  border-radius: 10px;
+  padding: 15px;
+}
+
+.delay-submitted-details div {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 0;
+  border-bottom: 1px solid #e9edf3;
+}
+
+.delay-submitted-details div:last-child {
+  border-bottom: none;
+}
+
+.delay-submitted-details span {
+  font-size: 11px;
+  color: #8b98a9;
+}
+
+.delay-submitted-details strong {
+  font-size: 11px;
+  color: #34445c;
+  text-align: right;
+}
+
+.delay-demo-warning {
+  background: #fff8eb;
+  border: 1px solid #f5e6c9;
+  border-radius: 8px;
+  padding: 12px;
+  color: #9b752f !important;
+  font-size: 11px !important;
+}
+
+/* Responsive Design */
+
+@media (max-width: 1100px) {
+  .delay-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 650px) {
+  .delay-page {
+    padding: 18px;
+  }
+
+  .delay-heading h1 {
+    font-size: 22px;
+  }
+
+  .delay-heading-icon {
+    width: 48px;
+    height: 48px;
+  }
+
+  .delay-form-card,
+  .delay-result-card {
+    padding: 18px;
+  }
+
+  .delay-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .delay-form-actions {
+    flex-direction: column-reverse;
+  }
+
+  .delay-reset-btn,
+  .delay-predict-btn {
+    width: 100%;
+  }
+}
